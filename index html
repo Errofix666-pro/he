@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Henna Art Mega Event 2026 | Entry Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(90,45,12,0.08), transparent 40%),
+                radial-gradient(circle at bottom right, rgba(90,45,12,0.08), transparent 40%),
+                #f4f1ee;
+        }
+
+        header {
+            background:
+                linear-gradient(
+                    rgba(90,45,12,0.9),
+                    rgba(90,45,12,0.9)
+                ),
+                repeating-radial-gradient(
+                    circle,
+                    rgba(255,255,255,0.06) 0px,
+                    rgba(255,255,255,0.06) 2px,
+                    transparent 2px,
+                    transparent 8px
+                );
+            color: #fff;
+            padding: 30px 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            background:
+                linear-gradient(
+                    rgba(255,255,255,0.96),
+                    rgba(255,255,255,0.96)
+                ),
+                repeating-linear-gradient(
+                    45deg,
+                    rgba(90,45,12,0.04) 0px,
+                    rgba(90,45,12,0.04) 1px,
+                    transparent 1px,
+                    transparent 10px
+                );
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 18px rgba(0,0,0,0.1);
+        }
+
+        .info {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        iframe {
+            width: 100%;
+            height: 1300px;
+            border: none;
+            background: #fff;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 13px;
+            color: #666;
+            padding: 25px 10px 35px;
+            position: relative;
+        }
+
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 120px;
+            height: 2px;
+            background: rgba(90,45,12,0.4);
+            transform: translateX(-50%);
+        }
+
+        footer span {
+            display: block;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Henna Art Mega Event 2026</h1>
+    <p>Official Online Entry Portal – Kerala</p>
+</header>
+
+<div class="container">
+    <div class="info">
+        <p>
+            Kerala’s premier Henna Art competition.<br>
+            Fill the entry form below to participate.
+        </p>
+    </div>
+
+    <!-- 🔽 PASTE YOUR GOOGLE FORM EMBED LINK BELOW 🔽 -->
+    <iframe src="PASTE_YOUR_GOOGLE_FORM_EMBED_LINK_HERE"></iframe>
+</div>
+
+<footer>
+    © 2026 Henna Art Mega Event – Kerala
+    <span>📧 hennaartmegaevent@gmail.com</span>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Henna Art Mega Event 2026 | Entry Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(90,45,12,0.08), transparent 40%),
+                radial-gradient(circle at bottom right, rgba(90,45,12,0.08), transparent 40%),
+                #f4f1ee;
+        }
+
+        header {
+            background:
+                linear-gradient(
+                    rgba(90,45,12,0.9),
+                    rgba(90,45,12,0.9)
+                ),
+                repeating-radial-gradient(
+                    circle,
+                    rgba(255,255,255,0.06) 0px,
+                    rgba(255,255,255,0.06) 2px,
+                    transparent 2px,
+                    transparent 8px
+                );
+            color: #fff;
+            padding: 30px 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            background:
+                linear-gradient(
+                    rgba(255,255,255,0.96),
+                    rgba(255,255,255,0.96)
+                ),
+                repeating-linear-gradient(
+                    45deg,
+                    rgba(90,45,12,0.04) 0px,
+                    rgba(90,45,12,0.04) 1px,
+                    transparent 1px,
+                    transparent 10px
+                );
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 18px rgba(0,0,0,0.1);
+        }
+
+        .info {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        iframe {
+            width: 100%;
+            height: 1300px;
+            border: none;
+            background: #fff;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 13px;
+            color: #666;
+            padding: 25px 10px 35px;
+            position: relative;
+        }
+
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 120px;
+            height: 2px;
+            background: rgba(90,45,12,0.4);
+            transform: translateX(-50%);
+        }
+
+        footer span {
+            display: block;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Henna Art Mega Event 2026</h1>
+    <p>Official Online Entry Portal – Kerala</p>
+</header>
+
+<div class="container">
+    <div class="info">
+        <p>
+            Kerala’s premier Henna Art competition.<br>
+            Fill the entry form below to participate.
+        </p>
+    </div>
+
+    <!-- 🔽 PASTE YOUR GOOGLE FORM EMBED LINK BELOW 🔽 -->
+    <iframe src="PASTE_YOUR_GOOGLE_FORM_EMBED_LINK_HERE"></iframe>
+</div>
+
+<footer>
+    © 2026 Henna Art Mega Event – Kerala
+    <span>📧 hennaartmegaevent@gmail.com</span>
+</footer>
+
+</body>
+</html>
